@@ -36,14 +36,14 @@ SBreadcrumbs {
         line-height: var(--intergalactic-lh-200, 142%);
         color: var(--intergalactic-text-secondary, #6c6e79);
         text-decoration: none;
-        cursor: pointer;
         text-overflow: ellipsis;
         white-space: nowrap;
         overflow: hidden;
 
-        &:hover {
+        &[href]:hover {
           text-decoration: underline;
           color: var(--intergalactic-text-primary, #191b23);
+          cursor: pointer;
         }
       }
 
